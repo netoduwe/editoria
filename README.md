@@ -19,6 +19,13 @@ O vídeo pode estar em qualquer pasta: arraste o arquivo para a janela do agente
 
 Quer ajustar? Peça em português: *"troca a cor da legenda para amarelo"*, *"tira o card dos 12 segundos"*, *"deixa mais rápido"*.
 
+## O que ele faz por você
+- **Entende o pedido:** pode pedir do seu jeito ("encurta esse vídeo", "deixa premium", "faz cortes dessa live"). O agente lê sua marca e seu gosto, monta o briefing, pergunta só o que for decisão sua (no máximo 3 perguntas, com opções) e escolhe o caminho.
+- **Diretor criativo:** em motion, anúncio ou vídeo com muitas cenas gráficas, ele primeiro escreve o roteiro com retenção, faz o storyboard plano a plano e mostra uma prévia quadro a quadro. Só anima depois do seu ok.
+- **Aprende seu gosto:** tudo que você aprova ou reprova vai para `marca/gosto.md`. O que você reprovou não volta.
+- **Editor:** corta pausas e tomadas repetidas, legenda palavra a palavra, zoom na palavra-chave, tela dividida com o slide, B-roll, áudio nivelado. Vídeo longo vira tutorial curto (ele propõe a estrutura antes).
+- **Motion:** HyperFrames, Motion Graphics Pro (GSAP/CSS 3D), exemplos 3D prontos em `templates/motion-3d/` e o motor de cenas do `reconstruir-video` (recria um vídeo de referência cena a cena, com a sua voz e a sua marca).
+- **Biblioteca:** referências da turma e seus projetos num feed só (veja abaixo).
 ## Biblioteca
 Peça ao agente "abre a biblioteca" (ou rode `node scripts/biblioteca.mjs`) e abra http://127.0.0.1:9127/. É um feed só, com as referências da turma e os seus projetos:
 - **Assistir**: clique na capa e o vídeo toca no próprio card.

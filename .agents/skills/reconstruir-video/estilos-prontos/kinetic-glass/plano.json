@@ -1,0 +1,321 @@
+{
+ "destaques": {
+  "editor": "risca",
+  "team": "risca",
+  "watched": "laranja",
+  "3D": "laranja"
+ },
+ "cenas": [
+  {
+   "frase": "What if",
+   "tipo": "desktop",
+   "img": "img/macbook_mar.png",
+   "tela": {
+    "x": 543,
+    "y": 206,
+    "w": 833,
+    "h": 511
+   },
+   "tituloAte": 2,
+   "digitaDe": 3,
+   "recuaEm": 1.2,
+   "janelaEm": 1.55,
+   "mergulhaEm": 2.1
+  },
+  {
+   "frase": "Not an editor",
+   "tipo": "titulo",
+   "fundo": "lavanda"
+  },
+  {
+   "frase": "A skill file",
+   "tipo": "titulo",
+   "fundo": "lavanda",
+   "pequeno": "just this.",
+   "doc": "SKILL.md",
+   "tam": 110,
+   "entrada": "recua"
+  },
+  {
+   "frase": "I dropped it",
+   "tipo": "moldura",
+   "img": "img/notebook_nuvens.png",
+   "tela": {
+    "x": 621,
+    "y": 277,
+    "w": 677,
+    "h": 383
+   },
+   "entrada": "zoom",
+   "mergulho": true
+  },
+  {
+   "frase": "gave it one",
+   "tipo": "janela",
+   "saudacao": "Good morning, Tim",
+   "texto": "make me a cinematic motion video with seamless transitions",
+   "rodape": "Project or folder ⌄"
+  },
+  {
+   "frase": "So you want",
+   "tipo": "notif",
+   "app": "Motion",
+   "entrada": "recua"
+  },
+  {
+   "frase": "silky smooth animations",
+   "tipo": "busca",
+   "itens": [
+    "Silky Smooth Animations",
+    "camera-moves.mp4",
+    "smooth-transitions.mp4",
+    "kinetic-type.html"
+   ]
+  },
+  {
+   "frase": "Just like this",
+   "tipo": "titulo",
+   "fundo": "onda",
+   "cor": "#fff",
+   "peso": 800,
+   "entrada": "zoom"
+  },
+  {
+   "frase": "Or maybe something",
+   "tipo": "slider",
+   "app": "Motion",
+   "de": 30,
+   "ate": 86,
+   "entrada": "giro",
+   "quebra": "a little",
+   "final": 28,
+   "rotulo": "Intensity"
+  },
+  {
+   "frase": "I'm going to show",
+   "tipo": "abas",
+   "estilo": "botao",
+   "expande": true,
+   "itens": [
+    {
+     "txt": "show you",
+     "ic": "▶"
+    },
+    {
+     "txt": "how",
+     "ic": "⚲"
+    },
+    {
+     "txt": "to get",
+     "ic": "⤓"
+    }
+   ]
+  },
+  {
+   "frase": "3D camera moves",
+   "tipo": "seletor",
+   "itens": [
+    "29",
+    "30",
+    "31",
+    "1",
+    "2",
+    "3D",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "alvo": 5,
+   "rodape": [
+    "Calendars",
+    "Inbox"
+   ],
+   "entrada": "corte"
+  },
+  {
+   "frase": "smooth transitions",
+   "tipo": "abas",
+   "estilo": "texto",
+   "itens": [
+    {
+     "txt": "VIDEO"
+    },
+    {
+     "txt": "SMOOTH"
+    },
+    {
+     "txt": "TRANSITIONS"
+    },
+    {
+     "txt": "PORTRAIT"
+    },
+    {
+     "txt": "SLO-MO"
+    }
+   ],
+   "entrada": "zoom"
+  },
+  {
+   "frase": "and kinetic type",
+   "tipo": "cinetico",
+   "texto": "kinetic type",
+   "entrada": "recua",
+   "cps": 22,
+   "digitaEm": 0.1
+  },
+  {
+   "frase": "Claude in seconds",
+   "tipo": "janela",
+   "saudacao": "Good morning, Tim",
+   "texto": "Make a smooth 3D product animation",
+   "cps": 110,
+   "rodape": "Project or folder ⌄",
+   "resposta": {
+    "titulo": "3D product animation"
+   },
+   "entrada": "zoom"
+  },
+  {
+   "frase": "No after effects",
+   "tipo": "dock",
+   "icones": [
+    {
+     "l": "S",
+     "c": "#e9eef7",
+     "tc": "#2a7cf6"
+    },
+    {
+     "l": "💬",
+     "c": "#34c759"
+    },
+    {
+     "l": "➤",
+     "c": "#e9f2ff",
+     "tc": "#2a7cf6"
+    },
+    {
+     "l": "✉",
+     "c": "#1e90ff"
+    },
+    {
+     "l": "Ae",
+     "c": "#1a1550",
+     "tc": "#a59bff",
+     "nome": "After Effects",
+     "riscar": true
+    },
+    {
+     "l": "✳",
+     "c": "#EE6A3C",
+     "nome": "Claude"
+    },
+    {
+     "l": "✿",
+     "c": "#fff",
+     "tc": "#f2a"
+    },
+    {
+     "l": "17",
+     "c": "#fff",
+     "tc": "#222"
+    },
+    {
+     "l": "",
+     "c": "#ffd84d"
+    }
+   ],
+   "focos": [
+    [
+     4,
+     0.25
+    ],
+    [
+     5,
+     0.8
+    ]
+   ]
+  },
+  {
+   "frase": "Every frame",
+   "tipo": "moldura",
+   "img": "img/notebook_nuvens.png",
+   "tela": {
+    "x": 621,
+    "y": 277,
+    "w": 677,
+    "h": 383
+   },
+   "recuo": true
+  },
+  {
+   "frase": "came from",
+   "tipo": "moldura",
+   "img": "img/monitor_noite.png",
+   "tela": {
+    "x": 507,
+    "y": 163,
+    "w": 967,
+    "h": 513
+   },
+   "recuo": true
+  },
+  {
+   "frase": "And right now",
+   "tipo": "notas",
+   "notas": [
+    {
+     "frase": "And right now",
+     "texto": "And right now",
+     "x": 700,
+     "y": 700
+    },
+    {
+     "frase": "you're thinking",
+     "texto": "you're thinking",
+     "x": 1500,
+     "y": 980,
+     "rot": 3
+    },
+    {
+     "frase": "no way",
+     "texto": "NO WAY.",
+     "x": 2300,
+     "y": 1300,
+     "carimbo": true
+    }
+   ]
+  },
+  {
+   "frase": "Want it",
+   "tipo": "celular",
+   "fala": "Want it?",
+   "comentarios": [
+    {
+     "nome": "maxi.edits",
+     "quando": "8h",
+     "texto": "Director 🔥",
+     "cor": "#b9a6e8",
+     "acoes": "Reply   Hide",
+     "mais": "View 1 more reply"
+    },
+    {
+     "nome": "lena.motion",
+     "quando": "10h",
+     "texto": "Director please",
+     "cor": "#5fc2a8",
+     "acoes": "Reply"
+    }
+   ],
+   "digita": "Director",
+   "meu": {
+    "nome": "t1mline",
+    "quando": "now · Author",
+    "texto": "Director",
+    "cor": "#6b5547",
+    "acoes": "Reply   Edit"
+   }
+  }
+ ]
+}

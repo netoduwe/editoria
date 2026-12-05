@@ -13,3 +13,6 @@ biblioteca/local/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# renders dos exemplos de motion 3D
+templates/motion-3d/*/out/
