@@ -1,0 +1,12 @@
+{
+  "titulo": "Motion 3D (objeto por frase e interface que vira 3D)",
+  "categoria": "motion",
+  "estilo": null,
+  "formato": "9:16",
+  "duracao": 19.6,
+  "aprender": [
+    "Um objeto 3D por frase, com a palavra-chave enorme atrás dele",
+    "Interface montada ao vivo que vira laje 3D e explode em camadas",
+    "Copie a pasta do exemplo, troque copy, cores e tempos e renderize quadro a quadro"
+  ]
+}

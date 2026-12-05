@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(fonts/Inter.ttf)}
+@font-face{font-family:InterI;src:url(fonts/Inter-Italic.ttf)}
+:root{--sky1:#A2ACEC;--sky2:#B4D6F3;--navy:#0B1119;--glow:#1B3A8C;--hl:#4BF08A;--hl2:#3F6BFF}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inter}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.sky{background:linear-gradient(180deg,var(--sky1) 0%,#A9C3F0 45%,var(--sky2) 100%)}
+.dark{background:radial-gradient(ellipse 80% 45% at 50% 18%,var(--glow) 0%,rgba(20,40,90,.35) 45%,transparent 75%),var(--navy)}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,.15) 60%,transparent 72%);filter:blur(2px)}
+.person{position:absolute;left:50%;bottom:0;width:1080px;height:1920px;transform-origin:50% 100%}
+.person video{width:100%;height:100%;object-fit:cover}
+.card{position:absolute;left:50%;width:840px;border-radius:26px;background:#1D1F24;border:2px solid rgba(255,255,255,.10);box-shadow:0 30px 80px rgba(10,20,60,.35);overflow:hidden;color:#E8EAF0}
+.card .hd{padding:28px 38px;font-size:34px;font-weight:600;color:#9AA3B5;border-bottom:1px solid rgba(255,255,255,.08)}
+.card .hd b{color:#7FB2FF;font-weight:600}
+.row{display:flex;align-items:center;gap:22px;padding:22px 38px;font-size:36px;border-bottom:1px solid rgba(255,255,255,.06)}
+.row .ic{width:40px;height:32px;border-radius:4px;background:#C9CED8;flex:none}
+.row .ck{margin-left:auto;width:44px;height:44px;border-radius:50%;background:#2BC36B;display:flex;align-items:center;justify-content:center}
+.row .r{margin-left:auto;color:#8A93A6;font-size:29px}
+.row.hi{background:#F7E7A6;color:#5A4A10}
+.bar{height:24px;margin:10px 38px 22px;border-radius:9px;background:#2C2F36;overflow:hidden}.bar i{display:block;height:100%;background:#2BC36B;border-radius:9px}
+.code{padding:26px 34px;font:500 27px/1.55 Consolas,monospace;color:#D6DAE3;white-space:pre}
+.dots{padding:16px 22px 0;display:flex;gap:9px}.dots i{width:14px;height:14px;border-radius:50%}
+.img{display:block;width:100%}
+.big{padding:50px 30px 20px;font:800 150px/1 Inter;letter-spacing:-4px;text-align:center;color:#7CE3FF}
+.cap{position:absolute;left:40px;right:40px;text-align:center;white-space:nowrap}
+.c-caps{font:italic 800 70px/1 InterI,Inter;letter-spacing:-2px;text-transform:uppercase}
+.c-low{font:700 64px/1 Inter;letter-spacing:-2px}
+.cap .w{display:inline-block}
+.hl{color:var(--hl)!important}.hl2{color:var(--hl2)!important;font-family:InterI,Inter;font-style:italic;font-weight:600}
+.flash{position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,rgba(255,255,255,.0) 0%,#fff 35%,#fff 65%,rgba(170,235,255,.0) 100%);z-index:9}
+</style></head><body><div id="root"></div>
+<script>
+// Tempo único: window.__T. Cenas vêm de window.SPEC.
+const S=window.SPEC,root=document.getElementById('root'),vids=[];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>1-Math.pow(1-cl(x),3),back=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const esc=s=>String(s).replace(/</g,'&lt;');
+function mkVideo(src){const v=document.createElement('video');v.src=src;v.muted=true;v.preload='auto';vids.push(v);return v}
+function seek(v,x){return new Promise(r=>{x=Math.max(0,Math.min(x,(v.duration||1e9)-.04));if(Math.abs(v.currentTime-x)<.001)return r();v.addEventListener('seeked',()=>r(),{once:true});v.currentTime=x})}
+// cartão de interface: lista | progresso | codigo | numero | imagem
+function card(c){let h='';
+ if(c.tipo==='codigo')h=`<div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><div class="code">${esc(c.texto)}</div>`;
+ else if(c.tipo==='numero')h=`<div class="big" data-n="${c.numero}">0</div>${c.legenda?`<div class="hd" style="text-align:center;border:0">${esc(c.legenda)}</div>`:''}`;
+ else if(c.tipo==='imagem')h=`<img class="img" src="${c.src}">${c.titulo?`<div class="hd" style="border:0;color:#E8EAF0">${esc(c.titulo)}</div>`:''}`;
+ else{h=`<div class="hd">${c.titulo||''}</div>`+(c.progresso!=null?`<div class="bar"><i data-p="${c.progresso}"></i></div>`:'')+
+   (c.itens||[]).map((x,i)=>`<div class="row${x.destaque?' hi':''}"><span class="ic"></span><span>${esc(x.t??x)}</span>${x.r?`<span class="r">${esc(x.r)}</span>`:c.checks?`<span class="ck" data-i="${i}"><svg width="24" height="24" viewBox="0 0 20 20"><path d="M4 10l4 4 8-9" stroke="#fff" stroke-width="3" fill="none"/></svg></span>`:''}</div>`).join('')}
+ return h}
+function animCard(el,t,t0){const q=t-t0;
+ el.querySelectorAll('.row').forEach((r,i)=>{const p=ease((q-.15-i*.07)/.3);r.style.opacity=p;r.style.transform=`translateX(${(1-p)*-30}px)`});
+ el.querySelectorAll('.ck').forEach((c,i)=>c.style.transform=`scale(${back((q-.5-i*.18)/.3)})`);
+ el.querySelectorAll('.bar i').forEach(b=>b.style.width=(+b.dataset.p*ease((q-.2)/1.2))+'%');
+ el.querySelectorAll('.big').forEach(b=>b.textContent=Math.round(+b.dataset.n*ease((q-.1)/1.1)).toLocaleString(S.locale||'pt-BR'));
+ el.querySelectorAll('.code').forEach(c=>{if(!c.dataset.f)c.dataset.f=c.textContent;const f=c.dataset.f;c.textContent=f.slice(0,Math.floor(f.length*cl((q-.1)/1.4)))})}
+// legenda: blocos de 1–3 palavras, palavra entra com pop + desfoque; destaque em verde (hl) ou azul itálico (hl2)
+function caption(cap,chunks,t,estilo,cor){const c=(chunks||[]).filter(x=>t>=x.t0).pop();cap.className='cap '+(estilo==='caps'?'c-caps':'c-low');cap.style.color=cor;
+ if(!c){cap.innerHTML='';return}
+ cap.innerHTML=c.w.map(([w,tw,h])=>{const p=ease((t-tw)/.18);return t<tw?'':`<span class="w ${h||''}" style="opacity:${p};filter:blur(${(1-p)*8}px);transform:translateY(${(1-p)*14}px) scale(${.9+.1*p})">${esc(w)}</span>`}).join(' ')}
+const B={
+ // apresentador recortado no céu + cartão flutuando acima da cabeça
+ sky(s,el){el.className+=' sky';const orbs=(s.orbs||[[860,150,330],[120,1500,260],[980,1250,200]]);
+  el.innerHTML=orbs.map(o=>`<div class="orb" style="left:${o[0]-o[2]/2}px;top:${o[1]-o[2]/2}px;width:${o[2]}px;height:${o[2]}px"></div>`).join('')+
+  `<div class="person"></div>${s.card?`<div class="card" style="top:${s.cardY||250}px;width:${s.card.largura||840}px">${card(s.card)}</div>`:''}<div class="cap" style="top:${s.capY||(s.card?860:760)}px"></div>`;
+  const v=mkVideo(s.src);el.querySelector('.person').appendChild(v);if(s.pos)v.style.objectPosition=s.pos;
+  const P=el.querySelector('.person'),C=el.querySelector('.card'),cap=el.querySelector('.cap');
+  return async t=>{const r=t-s.t0;
+   el.querySelectorAll('.orb').forEach((o,i)=>o.style.transform=`translate(${Math.sin(r*.6+i)*14}px,${Math.cos(r*.5+i)*10}px)`);
+   P.style.transform=`translateX(-50%) translateY(${s.desce??330}px) scale(${(s.escala||.92)*(1+.02*cl(r/4))})`;
+   if(C){const p=back((t-(s.cardT??s.t0))/.45);C.style.opacity=cl((t-(s.cardT??s.t0))/.12);C.style.transform=`translateX(-50%) translateY(${(1-p)*-40}px) scale(${.85+.15*p}) rotate(${(1-p)*-2}deg)`;C.style.filter=`blur(${(1-cl(p))*10}px)`;animCard(C,t,s.cardT??s.t0)}
+   caption(cap,s.chunks,t,s.estilo,'#15171C');await seek(v,(s.srcStart??s.t0)+r)}},
+ // fundo escuro azul-marinho: cartão grande no centro + legenda itálica caixa-alta branca
+ dark(s,el){el.className+=' dark';
+  el.innerHTML=`<div class="card" style="top:${s.cardY||560}px;width:${s.card.largura||860}px">${card(s.card)}</div><div class="cap" style="top:${s.capY||1340}px"></div>`;
+  const C=el.querySelector('.card'),cap=el.querySelector('.cap');
+  return t=>{const q=t-s.t0,p=ease(q/.35);
+   C.style.transform=`translateX(-50%) translateX(${(1-p)*260}px) scale(${1+.05*cl(q/3)})`;C.style.filter=`blur(${(1-p)*14}px)`;C.style.opacity=cl(q/.08);animCard(C,t,s.t0);
+   caption(cap,s.chunks,t,'caps','#fff');cap.querySelectorAll('.hl2').forEach(x=>x.style.setProperty('color','#7FA6FF','important'))}},
+ // rosto em tela cheia (fundo original), legenda branca
+ full(s,el){el.style.background='#000';const v=mkVideo(s.src0||s.src);Object.assign(v.style,{position:'absolute',inset:0,width:'100%',height:'100%',objectFit:'cover',transformOrigin:'50% 35%'});el.appendChild(v);
+  el.insertAdjacentHTML('beforeend',`<div class="cap" style="top:${s.capY||1150}px;text-shadow:0 3px 16px rgba(0,0,0,.5)"></div>`);const cap=el.querySelector('.cap');
+  return async t=>{v.style.transform=`scale(${1.08+.03*cl((t-s.t0)/3)})`;caption(cap,s.chunks,t,s.estilo||'low','#fff');await seek(v,(s.srcStart??s.t0)+t-s.t0)}}
+};
+const scenes=S.scenes.map(s=>{const el=document.createElement('div');el.className='sc';root.appendChild(el);return{s,el,f:B[s.type](s,el)}});
+const fl=document.createElement('div');fl.className='flash';root.appendChild(fl);
+window.DURATION=S.duration;
+window.renderAt=async t=>{window.__T=t;for(const x of scenes){const on=t>=x.s.t0&&t<x.s.t1;x.el.style.display=on?'block':'none';if(on)await x.f(t)}
+ // clarão de luz (light leak) varrendo a tela nas trocas marcadas com "flash"
+ const f=scenes.find(x=>x.s.flash&&Math.abs(t-x.s.t0)<.2);if(f){const q=(t-f.s.t0+.2)/.4;fl.style.opacity=Math.sin(Math.PI*cl(q));fl.style.transform=`translateX(${(q-.5)*900}px)`}else fl.style.opacity=0};
+Promise.all([document.fonts.load('800 50px Inter'),document.fonts.load('italic 800 50px InterI'),document.fonts.ready,...vids.map(v=>new Promise(r=>v.readyState>=2?r():v.addEventListener('loadeddata',r,{once:true})))]).then(()=>window.__ready=true);
+</script></body></html>

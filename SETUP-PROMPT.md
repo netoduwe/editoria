@@ -39,6 +39,14 @@ Busca imagens e vídeos de apoio (notícia, marca, pessoa, produto) com prévia 
 3. python .agents/skills/get-brolls/scripts/gb.py doctor   (no macOS/Linux: python3). Precisa mostrar "missing" vazio.
 Se esta etapa falhar, me diga o motivo e siga o setup: só o B-roll fica indisponível até resolver.
 
+ETAPA 3C — Motores extras de motion (opcional)
+Servem para recriar um vídeo cena a cena (reconstruir-video), o estilo Sky Card e os exemplos de motion 3D. Rode nesta pasta:
+1. python -m pip install faster-whisper numpy pillow playwright mediapipe scipy   (no macOS/Linux: python3)
+2. python -m playwright install chromium
+3. Defina a variável CHROME com o caminho do Google Chrome (Windows: C:\Program Files\Google\Chrome\Application\chrome.exe; macOS: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome).
+4. python .agents/skills/reconstruir-video/scripts/verificar.py
+5. Dentro de templates/motion-3d: npm install
+Se falhar, me diga o motivo e siga o setup: só esses motores ficam indisponíveis.
 ETAPA 4 — Teste de verdade
 Rode: node scripts/teste-setup.mjs
 Ele precisa terminar com "✓ Tudo pronto". Se algo falhar (✗), resolva e rode de novo. Não avance com falha. Itens com ⚠ são opcionais (só afetam copiar estilo a partir de links): tente resolver, mas pode seguir.
