@@ -19,6 +19,13 @@ O vídeo pode estar em qualquer pasta: arraste o arquivo para a janela do agente
 
 Quer ajustar? Peça em português: *"troca a cor da legenda para amarelo"*, *"tira o card dos 12 segundos"*, *"deixa mais rápido"*.
 
+## O que ele faz por você
+- **Entende o pedido:** pode pedir do seu jeito ("encurta esse vídeo", "deixa premium", "faz cortes dessa live"). O agente lê sua marca e seu gosto, monta o briefing, pergunta só o que for decisão sua (no máximo 3 perguntas, com opções) e escolhe o caminho.
+- **Diretor criativo:** em motion, anúncio ou vídeo com muitas cenas gráficas, ele primeiro escreve o roteiro com retenção, faz o storyboard plano a plano e mostra uma prévia quadro a quadro. Só anima depois do seu ok.
+- **Aprende seu gosto:** tudo que você aprova ou reprova vai para `marca/gosto.md`. O que você reprovou não volta.
+- **Editor:** corta pausas e tomadas repetidas, legenda palavra a palavra, zoom na palavra-chave, tela dividida com o slide, B-roll, áudio nivelado. Vídeo longo vira tutorial curto (ele propõe a estrutura antes).
+- **Motion:** HyperFrames, Motion Graphics Pro (GSAP/CSS 3D), exemplos 3D prontos em `templates/motion-3d/` e o motor de cenas do `reconstruir-video` (recria um vídeo de referência cena a cena, com a sua voz e a sua marca).
+- **Biblioteca:** referências da turma e seus projetos num feed só (veja abaixo).
 ## Biblioteca
 Peça ao agente "abre a biblioteca" (ou rode `node scripts/biblioteca.mjs`) e abra http://127.0.0.1:9127/. É um feed só, com as referências da turma e os seus projetos:
 - **Assistir**: clique na capa e o vídeo toca no próprio card.
@@ -58,7 +65,7 @@ A skill `motion-graphics-pro` está incluída para Codex e Claude Code, com dire
 Inclui quatro referências técnicas, template e ferramentas. O agente cria o projeto com `node scripts/criar-motion-pro.mjs <nome>`, instala as dependências locais e mostra o storyboard antes de animar. Não inclui a biblioteca pessoal de referências nem skills de licença individual. Para o fluxo HyperFrames, continue usando `motion-design`.
 
 ## B-roll (imagens de apoio)
-Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notícias"*, ou só *"põe b-roll no minuto 0:12"*. Quando o seu roteiro cita fato, notícia, marca, pessoa ou dado, o agente usa a skill [get-brolls](https://github.com/engenheirodevideo/get-brolls) (instalada no setup): busca a fonte de verdade, mostra as prévias para você aprovar e só então baixa o trecho, que entra no vídeo sincronizado com a sua fala. A origem e as condições de uso de cada trecho ficam registradas em `projetos/<nome>/broll/entrega/`.
+Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notícias"*, ou só *"põe b-roll no minuto 0:12"*. O agente prioriza os arquivos que você fornecer. Para buscar material externo, ele confere a fonte e os direitos de uso, registra a origem em `projetos/<nome>/broll/ORIGEM.md` e mostra uma prévia para você aprovar antes de inserir. Se não for possível confirmar os direitos, cria um gráfico original ou deixa o trecho sem B-roll.
 
 ## Pastas
 `entrada/` seus brutos (nunca alterados) · `saida/` vídeos prontos · `projetos/` bastidores de cada edição (os guardados aparecem na biblioteca) · `biblioteca/` o feed · `marca/` sua identidade · `estilos/` receitas · `referencias/` inspirações e vídeos de referência · `fontes/` fontes livres · `scripts/` ferramentas.

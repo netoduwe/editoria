@@ -1,0 +1,15 @@
+{
+  "correcoes": {"Nútreo": "nutri", "nutricião": "nutrição", "Esperem": "Espere em", "Que": "que", "Avançado": "avançado", "Sábado": "Saiba", "a": "a"},
+  "destaques": {"abertas": "hl", "agora": "hl", "vitalício": "hl2", "inveja": "hl", "história": "hl2", "referência": "hl", "comunidade": "hl2", "impulsiona": "hl"},
+  "palavras_por_bloco": 2,
+  "cenas": [
+    {"frase": "As inscrições para Black Friday", "tipo": "sky", "estilo": "caps", "card": {"tipo": "lista", "titulo": "<b>black-friday</b> / inscrições", "checks": true, "itens": ["Nutrição Avançada", "Acesso vitalício", "Comunidade ativa"]}},
+    {"frase": "E olha, se tem um momento", "tipo": "sky", "card": {"tipo": "numero", "numero": 1, "legenda": "momento: é agora"}},
+    {"frase": "Eu abri acesso vitalício", "tipo": "dark", "flash": true, "card": {"tipo": "lista", "titulo": "Meus cursos", "progresso": 100, "checks": true, "itens": ["Nutrição clínica", "Nutrição esportiva", "Comportamento alimentar", "Prescrição avançada"]}},
+    {"frase": "E tem novidades", "tipo": "sky", "card": {"tipo": "lista", "titulo": "Novidades", "itens": [{"t": "Módulo novo", "r": "hoje"}, {"t": "Bônus exclusivo", "r": "Black"}, {"t": "Aulas ao vivo", "r": "dez"}]}},
+    {"frase": "É a melhor condição da história", "tipo": "dark", "flash": true, "card": {"tipo": "numero", "numero": 100, "legenda": "% de acesso, para sempre"}},
+    {"frase": "Você vai ter acesso a tudo", "tipo": "sky", "estilo": "low", "card": {"tipo": "lista", "titulo": "Nutri avançado", "checks": true, "itens": ["Atende com segurança", "Fala com clareza", "É referência"]}},
+    {"frase": "Você está a uma decisão", "tipo": "dark", "flash": true, "card": {"tipo": "lista", "titulo": "Comunidade", "progresso": 85, "itens": [{"t": "Cresce junto", "r": "ativa"}, {"t": "Compartilha conhecimento", "r": "todo dia"}, {"t": "Te impulsiona", "r": "", "destaque": true}]}},
+    {"frase": "A inscrição está aberta", "tipo": "sky", "estilo": "caps", "card": {"tipo": "lista", "titulo": "CLIQUE ABAIXO", "itens": [{"t": "Saiba mais e garanta sua vaga", "destaque": true}]}}
+  ]
+}

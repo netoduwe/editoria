@@ -17,7 +17,7 @@ Se a pasta já tem o CLAUDE.md, pule esta etapa.
 Leia o CLAUDE.md (ou AGENTS.md) desta pasta: ele descreve como o editor funciona.
 
 ETAPA 1 — Diagnóstico
-Descubra meu sistema (Windows, macOS ou Linux), espaço livre em disco (preciso de pelo menos 10 GB) e memória. Verifique se já existem: Node.js 22+, FFmpeg/FFprobe, Git, Google Chrome, yt-dlp e Python 3.11+ (este só para o B-roll). Me mostre uma lista curta do que já tenho e do que falta.
+Descubra meu sistema (Windows, macOS ou Linux), espaço livre em disco (preciso de pelo menos 10 GB) e memória. Verifique se já existem: Node.js 22+, FFmpeg/FFprobe, Git, Google Chrome e yt-dlp. Me mostre uma lista curta do que já tenho e do que falta.
 
 ETAPA 2 — Instalar o que faltar
 - Windows: use winget (Node: OpenJS.NodeJS.LTS · FFmpeg: Gyan.FFmpeg · Git: Git.Git · Chrome: Google.Chrome · yt-dlp: yt-dlp.yt-dlp · Python: Python.Python.3.12).
@@ -32,13 +32,14 @@ Rode, nesta ordem, e me mostre um resumo de cada resultado:
 2. npx --yes hyperframes models install parakeet   (transcrição local em português, ~640 MB)
 3. npx --yes hyperframes doctor             (Node, FFmpeg, FFprobe e Chrome precisam estar ✓; whisper-cpp e TTS podem ficar ✗)
 
-ETAPA 3B — B-roll (skill get-brolls)
-Busca imagens e vídeos de apoio (notícia, marca, pessoa, produto) com prévia para eu aprovar e origem registrada. Rode nesta pasta:
-1. git clone https://github.com/engenheirodevideo/get-brolls.git .agents/skills/get-brolls   (se a pasta já existir, rode git -C .agents/skills/get-brolls pull)
-2. Windows: powershell -ExecutionPolicy Bypass -File .agents/skills/get-brolls/scripts/install.ps1 · macOS/Linux: bash .agents/skills/get-brolls/scripts/install.sh
-3. python .agents/skills/get-brolls/scripts/gb.py doctor   (no macOS/Linux: python3). Precisa mostrar "missing" vazio.
-Se esta etapa falhar, me diga o motivo e siga o setup: só o B-roll fica indisponível até resolver.
-
+ETAPA 3C — Motores extras de motion (opcional)
+Servem para recriar um vídeo cena a cena (reconstruir-video), o estilo Sky Card e os exemplos de motion 3D. Rode nesta pasta:
+1. python -m pip install faster-whisper numpy pillow playwright mediapipe scipy   (no macOS/Linux: python3)
+2. python -m playwright install chromium
+3. Defina a variável CHROME com o caminho do Google Chrome (Windows: C:\Program Files\Google\Chrome\Application\chrome.exe; macOS: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome).
+4. python .agents/skills/reconstruir-video/scripts/verificar.py
+5. Dentro de templates/motion-3d: npm install
+Se falhar, me diga o motivo e siga o setup: só esses motores ficam indisponíveis.
 ETAPA 4 — Teste de verdade
 Rode: node scripts/teste-setup.mjs
 Ele precisa terminar com "✓ Tudo pronto". Se algo falhar (✗), resolva e rode de novo. Não avance com falha. Itens com ⚠ são opcionais (só afetam copiar estilo a partir de links): tente resolver, mas pode seguir.
