@@ -16,3 +16,8 @@ Thumbs.db
 
 # renders dos exemplos de motion 3D
 templates/motion-3d/*/out/
+
+# cache do Python e backups da atualização sem Git
+__pycache__/
+*.pyc
+.backup-atualizacao/

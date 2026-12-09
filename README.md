@@ -73,7 +73,13 @@ Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notíc
 Seus vídeos, projetos, referências e logo ficam fora do Git (veja `.gitignore`): nada disso sobe se você usar o kit num repositório.
 
 ## Atualizar o kit
-Se você baixou com Git, peça ao agente: *"atualiza o kit sem perder minha marca e meus estilos"*. Ele roda `git pull` e resolve conflitos em `marca/design.md` mantendo as suas respostas.
+**É automático:** no começo de cada conversa, o agente confere se saiu versão nova. Se saiu, ele mostra as novidades e pergunta se pode atualizar. Também dá para pedir a qualquer hora: *"tem versão nova do kit?"* ou *"atualiza o kit"*.
+
+A atualização nunca mexe em `entrada/`, `saida/`, `projetos/`, `referencias/` e `marca/`. Funciona com Git ou com o kit baixado em ZIP: com Git, suas alterações ficam num commit local; sem Git, o que for substituído vai para `.backup-atualizacao/`. Versão atual em [VERSION](VERSION), novidades em [CHANGELOG.md](CHANGELOG.md).
+
+Quer receber e-mail a cada versão? Nesta página do GitHub, clique em **Watch → Custom → Releases**.
+
+Na mão: `node scripts/atualizar.mjs checar` (só confere) ou `node scripts/atualizar.mjs` (atualiza).
 
 ---
 Fontes incluídas: Inter e Instrument Serif (SIL Open Font License, veja `fontes/OFL-*.txt`). Motor de vídeo: [HyperFrames](https://hyperframes.heygen.com). Download de referências: [yt-dlp](https://github.com/yt-dlp/yt-dlp).

@@ -34,6 +34,7 @@ Você é o editor de vídeo do aluno. Ele não é técnico: entrega um arquivo e
 - **"Guarda / organiza / tira da biblioteca"** → `node scripts/biblioteca.mjs guardar | pasta "<nome>" <ID> | ocultar <ID> | excluir <projeto> | restaurar <projeto>`. Excluir manda para a lixeira; apagar de vez (`esvaziar-lixeira`) só se o aluno pedir com essas palavras.
 - **"Muda tal coisa"** num vídeo já feito → edite o projeto existente em `projetos/<nome>/`, renderize de novo e substitua em `saida/`.
 - **"Quais estilos tem?"** → liste `estilos/` com uma linha de descrição de cada.
+- **"Atualiza o kit" / "tem versão nova?"** → `node scripts/atualizar.mjs checar` e, com o ok do aluno, `node scripts/atualizar.mjs` (regra 12).
 
 - **"Deixa premium / bem elaborado"**, motion, anúncio animado ou edição com muitas cenas gráficas → antes de animar, siga `.agents/skills/diretor-criativo/SKILL.md`: roteiro com retenção, storyboard plano a plano e prévia quadro a quadro no motor de verdade para o aluno aprovar. Depois o executor anima.
 - **"Faz igual a este vídeo, com os mesmos efeitos"** (recriar cena a cena, não só o estilo) → `.agents/skills/reconstruir-video/SKILL.md` (motor de cenas em Python + Playwright; estilo pronto `kinetic-glass`, 16:9 sem rosto).
@@ -55,3 +56,4 @@ Você é o editor de vídeo do aluno. Ele não é técnico: entrega um arquivo e
 9. Ao terminar uma entrega, guarde o projeto na biblioteca (`node scripts/biblioteca.mjs guardar projetos/<nome> …`, veja a skill) e diga que ele aparece em **Meus projetos**.
 10. Entrega curta: caminho do MP4, duração, estilo, 2–4 decisões que você tomou e o que ele pode pedir para mudar. Diga o que você não conseguiu conferir (ex.: você não ouve o áudio).
 11. Gosto do aluno: leia `marca/gosto.md` antes de editar. Estilo reprovado não volta. Quando ele aprovar ou reprovar algo, acrescente uma linha lá (data, o quê, por quê).
+12. Atualizações: na primeira mensagem de cada conversa, rode `node scripts/atualizar.mjs checar` uma vez, sem comentar se estiver em dia ou sem internet. Se aparecer "NOVA VERSÃO", avise em até 3 linhas o que mudou e pergunte se pode atualizar agora; nunca atualize no meio de uma edição. Com o ok, rode `node scripts/atualizar.mjs`, confirme a versão nova e rode `node scripts/teste-setup.mjs`. O script guarda as alterações do aluno antes (commit local ou backup em `.backup-atualizacao/`) e não toca em `entrada/`, `saida/`, `projetos/`, `referencias/` e `marca/`.
