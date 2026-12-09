@@ -65,7 +65,7 @@ A skill `motion-graphics-pro` está incluída para Codex e Claude Code, com dire
 Inclui quatro referências técnicas, template e ferramentas. O agente cria o projeto com `node scripts/criar-motion-pro.mjs <nome>`, instala as dependências locais e mostra o storyboard antes de animar. Não inclui a biblioteca pessoal de referências nem skills de licença individual. Para o fluxo HyperFrames, continue usando `motion-design`.
 
 ## B-roll (imagens de apoio)
-Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notícias"*, ou só *"põe b-roll no minuto 0:12"*. Quando o seu roteiro cita fato, notícia, marca, pessoa ou dado, o agente usa a skill [get-brolls](https://github.com/engenheirodevideo/get-brolls) (instalada no setup): busca a fonte de verdade, mostra as prévias para você aprovar e só então baixa o trecho, que entra no vídeo sincronizado com a sua fala. A origem e as condições de uso de cada trecho ficam registradas em `projetos/<nome>/broll/entrega/`.
+Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notícias"*, ou só *"põe b-roll no minuto 0:12"*. O agente prioriza os arquivos que você fornecer. Para buscar material externo, ele confere a fonte e os direitos de uso, registra a origem em `projetos/<nome>/broll/ORIGEM.md` e mostra uma prévia para você aprovar antes de inserir. Se não for possível confirmar os direitos, cria um gráfico original ou deixa o trecho sem B-roll.
 
 ## Pastas
 `entrada/` seus brutos (nunca alterados) · `saida/` vídeos prontos · `projetos/` bastidores de cada edição (os guardados aparecem na biblioteca) · `biblioteca/` o feed · `marca/` sua identidade · `estilos/` receitas · `referencias/` inspirações e vídeos de referência · `fontes/` fontes livres · `scripts/` ferramentas.
