@@ -12,7 +12,7 @@ const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 const RAW = "https://raw.githubusercontent.com/netoduwe/editoria/main/";
 const ZIP = "https://github.com/netoduwe/editoria/archive/refs/heads/main.zip";
 // pastas do aluno: nunca sobrescritas na atualização sem Git
-const DO_ALUNO = ["entrada", "saida", "projetos", "referencias", "marca", "biblioteca/local", ".git"];
+const DO_ALUNO = ["entrada", "saida", "projetos", "referencias", "marca", "marcas", "biblioteca/local", ".git"];
 
 const ler = (f) => (existsSync(f) ? readFileSync(f, "utf8").trim() : "0.0.0");
 const num = (v) => v.split(".").map((n) => parseInt(n, 10) || 0);

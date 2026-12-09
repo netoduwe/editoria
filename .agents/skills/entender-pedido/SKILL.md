@@ -8,8 +8,9 @@ description: Porta de entrada de todo pedido do aluno. Entende o que ele quer (m
 O aluno não é técnico. Ele diz o resultado que quer; você traduz em briefing e escolhe o caminho. **Nunca peça o que dá para descobrir sozinho** (duração, resolução, fala, idioma, estilo padrão).
 
 ## 1. Ler antes de perguntar
-1. `marca/design.md` (cores, fontes, tom, CTA, estilo padrão, o que ele nunca quer).
-2. `marca/gosto.md` (o que ele já aprovou e reprovou). **Estilo reprovado não volta.**
+0. **Qual marca?** O pedido ou o briefing diz (`Marca: <nome>` → `marcas/<nome>/`); sem isso, `marca/`. Daqui em diante, "a marca" é essa pasta. Marca nova: copie `marcas/_modelo/` (ver `marcas/README.md`).
+1. `MEMORY.md` da marca (regras ativas) e `design.md` (cores, fontes, tom, CTA, estilo padrão, o que ele nunca quer).
+2. `gosto.md` da marca (o que ele já aprovou e reprovou). **Estilo reprovado não volta.** Se o pedido cita produto, preço ou oferta, confira `memoria/fatos.md`; antes de repetir um formato, veja `memoria/conhecimento.md`.
 3. O material: `node scripts/verificar.mjs "<arquivo>" --rapido` (duração, formato, folha de quadros). Se for vídeo falado e longo, leia a transcrição antes de decidir o formato.
 4. Se ele citou referência (link, ID da biblioteca, projeto antigo), abra.
 
@@ -32,6 +33,7 @@ Pedido com duas partes (ex.: "corta e faz uma vinheta") → faça as duas, cada 
 ## 3. Briefing (`projetos/<nome>/briefing.md`)
 Preencha com o que já sabe e marque `(proposta)` no que você decidiu:
 ```
+Marca: (nome da pasta em marcas/, ou "principal" para marca/)
 Objetivo: (vender, ensinar, engajar, anunciar)
 Plataforma e formato: (Reels/Shorts/TikTok 9:16 · YouTube 16:9 · ambos)
 Duração alvo:
@@ -40,7 +42,7 @@ Mensagem principal / gancho:
 CTA:
 Estilo ou referência:
 Precisa de: (legenda, b-roll, motion, música, SFX, capa)
-Nunca: (de marca/design.md e marca/gosto.md)
+Nunca: (do design.md e do gosto.md da marca)
 ```
 
 ## 4. Perguntar só o que falta
@@ -49,5 +51,10 @@ Pergunte **uma vez**, numa mensagem, no máximo 3 perguntas, cada uma com opçõ
 ### Vídeo longo → tutorial curto
 Antes de cortar, mostre a estrutura proposta em tabela (tempo · conteúdo · trecho do bruto) e a duração estimada. Cortes típicos: esperas de carregamento, tentativas que falharam, busca por menus, autorizações repetidas, assuntos fora do tema. Se faltar uma frase de ligação, escreva-a e diga ao aluno que ele pode gravar.
 
-## 5. Depois da entrega: aprender o gosto
-Quando o aluno aprovar ou reprovar algo, acrescente uma linha em `marca/gosto.md` (data, o quê, por quê, com as palavras dele). Na próxima edição isso vale como regra. Regra nova contra regra velha: vale a mais nova; avise qual substituiu.
+## 5. Depois da entrega: registrar na memória da marca
+- Aprovou ou reprovou algo → uma linha no `gosto.md` (data, o quê, por quê, com as palavras dele). Na próxima edição isso vale como regra. Regra nova contra regra velha: vale a mais nova; avise qual substituiu.
+- O motivo que serve para os próximos vídeos → `memoria/conhecimento.md`.
+- Fato confirmado (produto, preço, link, público) → `memoria/fatos.md`.
+- Vídeo entregue → linha em `memoria/entregas.md` (data, projeto, arquivo, resultado).
+- Regra que virou essencial → `MEMORY.md` (mantenha curto).
+Se a marca ainda não tem `MEMORY.md` ou `memoria/`, copie de `marcas/_modelo/`.

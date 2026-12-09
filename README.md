@@ -22,7 +22,8 @@ Quer ajustar? Peça em português: *"troca a cor da legenda para amarelo"*, *"ti
 ## O que ele faz por você
 - **Entende o pedido:** pode pedir do seu jeito ("encurta esse vídeo", "deixa premium", "faz cortes dessa live"). O agente lê sua marca e seu gosto, monta o briefing, pergunta só o que for decisão sua (no máximo 3 perguntas, com opções) e escolhe o caminho.
 - **Diretor criativo:** em motion, anúncio ou vídeo com muitas cenas gráficas, ele primeiro escreve o roteiro com retenção, faz o storyboard plano a plano e mostra uma prévia quadro a quadro. Só anima depois do seu ok.
-- **Aprende seu gosto:** tudo que você aprova ou reprova vai para `marca/gosto.md`. O que você reprovou não volta.
+- **Aprende seu gosto:** tudo que você aprova ou reprova vai para `marca/gosto.md`, e fatos, aprendizados e entregas ficam em `marca/memoria/`. O que você reprovou não volta.
+- **Várias marcas:** edita para clientes ou mais de um projeto? Cada um ganha `marcas/<nome>/` com identidade e memória próprias (veja `marcas/README.md`).
 - **Editor:** corta pausas e tomadas repetidas, legenda palavra a palavra, zoom na palavra-chave, tela dividida com o slide, B-roll, áudio nivelado. Vídeo longo vira tutorial curto (ele propõe a estrutura antes).
 - **Motion:** HyperFrames, Motion Graphics Pro (GSAP/CSS 3D), exemplos 3D prontos em `templates/motion-3d/` e o motor de cenas do `reconstruir-video` (recria um vídeo de referência cena a cena, com a sua voz e a sua marca).
 - **Biblioteca:** referências da turma e seus projetos num feed só (veja abaixo).
@@ -68,14 +69,14 @@ Inclui quatro referências técnicas, template e ferramentas. O agente cria o pr
 Peça: *"edita entrada/meu-video.mp4 com b-roll nas partes em que eu cito notícias"*, ou só *"põe b-roll no minuto 0:12"*. O agente prioriza os arquivos que você fornecer. Para buscar material externo, ele confere a fonte e os direitos de uso, registra a origem em `projetos/<nome>/broll/ORIGEM.md` e mostra uma prévia para você aprovar antes de inserir. Se não for possível confirmar os direitos, cria um gráfico original ou deixa o trecho sem B-roll.
 
 ## Pastas
-`entrada/` seus brutos (nunca alterados) · `saida/` vídeos prontos · `projetos/` bastidores de cada edição (os guardados aparecem na biblioteca) · `biblioteca/` o feed · `marca/` sua identidade · `estilos/` receitas · `referencias/` inspirações e vídeos de referência · `fontes/` fontes livres · `scripts/` ferramentas.
+`entrada/` seus brutos (nunca alterados) · `saida/` vídeos prontos · `projetos/` bastidores de cada edição (os guardados aparecem na biblioteca) · `biblioteca/` o feed · `marca/` sua identidade e memória · `marcas/` outras marcas · `estilos/` receitas · `referencias/` inspirações e vídeos de referência · `fontes/` fontes livres · `scripts/` ferramentas.
 
 Seus vídeos, projetos, referências e logo ficam fora do Git (veja `.gitignore`): nada disso sobe se você usar o kit num repositório.
 
 ## Atualizar o kit
 **É automático:** no começo de cada conversa, o agente confere se saiu versão nova. Se saiu, ele mostra as novidades e pergunta se pode atualizar. Também dá para pedir a qualquer hora: *"tem versão nova do kit?"* ou *"atualiza o kit"*.
 
-A atualização nunca mexe em `entrada/`, `saida/`, `projetos/`, `referencias/` e `marca/`. Funciona com Git ou com o kit baixado em ZIP: com Git, suas alterações ficam num commit local; sem Git, o que for substituído vai para `.backup-atualizacao/`. Versão atual em [VERSION](VERSION), novidades em [CHANGELOG.md](CHANGELOG.md).
+A atualização nunca mexe em `entrada/`, `saida/`, `projetos/`, `referencias/`, `marca/` e `marcas/`. Funciona com Git ou com o kit baixado em ZIP: com Git, suas alterações ficam num commit local; sem Git, o que for substituído vai para `.backup-atualizacao/`. Versão atual em [VERSION](VERSION), novidades em [CHANGELOG.md](CHANGELOG.md).
 
 Quer receber e-mail a cada versão? Nesta página do GitHub, clique em **Watch → Custom → Releases**.
 
