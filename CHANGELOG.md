@@ -2,6 +2,12 @@
 
 Cada versão nova entra no topo, no formato `## X.Y.Z — AAAA-MM-DD`. O agente lê esta lista para avisar o aluno.
 
+## 1.2.0 — 2026-12-29
+- Editor IA por @duweneto. Uso exclusivo de assinantes ativos com acesso ao kit. Revenda proibida. Consulte LICENSE.md para condições e exceções.
+- 29 novas skills, entre motores, receitas e integrações. Veja SKILLS.md para escolher entre as 38 disponíveis em cada editor.
+- Novidades em 3D, cortes de aula e live, estilos Lutz, mixagem de trilha local e revisão de vídeos. Os formatos de terceiros têm receitas próprias ou integração externa.
+- Imagens de apoio com origem registrada e revisão antes da montagem.
+
 ## 1.1.0 — 2026-12-09
 - **Memória da marca:** além do `gosto.md`, cada marca tem `MEMORY.md` (regras ativas) e `memoria/` com fatos, conhecimento e entregas. O agente lê antes de editar e registra depois de entregar.
 - **Várias marcas:** `marcas/<nome>/` para clientes e outros projetos, no mesmo formato de `marca/` (modelo em `marcas/_modelo/`). O briefing diz qual marca vale.

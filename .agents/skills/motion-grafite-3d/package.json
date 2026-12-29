@@ -1,0 +1,10 @@
+{
+  "name": "motion-grafite-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Motion editorial em grafite, prata e papel",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "gsap": "3.14.2"
+  }
+}

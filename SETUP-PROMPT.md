@@ -1,11 +1,15 @@
 # Prompt de setup (cole uma vez só)
 
+**Editor IA é um projeto de @duweneto.** Uso exclusivo de assinantes ativos com acesso ao Editor IA. Revenda e redistribuição proibidas. [Leia a licença e as exceções](LICENSE.md).
+
 1. Crie uma pasta vazia fácil de achar, por exemplo `Documentos/EditorIA` (ou use a pasta do ZIP já extraído).
 2. Abra essa pasta no **Claude Code** ou no **Codex**.
 3. Copie tudo do bloco abaixo e cole como sua primeira mensagem.
 
 ```text
 Você vai transformar esta pasta no meu editor de vídeo com IA. Não sou técnico: faça você mesmo, um passo por vez, explicando em uma linha o que está fazendo. Só me pergunte o que for decisão minha. Quando um comando pedir permissão de instalação, me avise antes.
+
+Antes da instalação, informe que o Editor IA é de @duweneto, exige assinatura ativa com acesso ao kit e proíbe revenda. Leia LICENSE.md assim que o kit estiver disponível. Se eu disser que não tenho acesso ativo, pare antes de instalar. Não peça senha, comprovante ou dados de pagamento.
 
 ETAPA 0 — Baixar o kit (só se faltar)
 Se esta pasta ainda não tem o arquivo CLAUDE.md, baixe o kit e coloque o conteúdo dele DIRETO nesta pasta (sem subpasta):

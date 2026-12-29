@@ -1,0 +1,78 @@
+{
+  "titulo": "Estudo de movimento",
+  "marca": "exemplo",
+  "duracao": 18,
+  "cenas": [
+    {
+      "t": 0,
+      "tipo": "texto",
+      "apoio": "O segredo",
+      "texto": "do ritmo"
+    },
+    {
+      "t": 1.7,
+      "tipo": "troca",
+      "apoio": "mude",
+      "de": "o som",
+      "texto": "o foco",
+      "entrada": "subida"
+    },
+    {
+      "t": 3.4,
+      "tipo": "selecao",
+      "apoio": "selecione",
+      "texto": "um detalhe",
+      "entrada": "iris"
+    },
+    {
+      "t": 5,
+      "tipo": "moeda",
+      "texto": "uma moeda",
+      "entrada": "corte",
+      "selo": "1"
+    },
+    {
+      "t": 7.1,
+      "tipo": "pilha",
+      "apoio": "de uma",
+      "texto": "para várias",
+      "entrada": "encaixe",
+      "selo": "1"
+    },
+    {
+      "t": 9.45,
+      "tipo": "disco",
+      "texto": "na batida",
+      "entrada": "iris"
+    },
+    {
+      "t": 11.3,
+      "tipo": "volume",
+      "texto": "3D",
+      "apoio": "em",
+      "entrada": "mergulho"
+    },
+    {
+      "t": 12.9,
+      "tipo": "imagem",
+      "imagem": "lente.jpg",
+      "texto": "Sua cena",
+      "entrada": "subida"
+    },
+    {
+      "t": 14.4,
+      "tipo": "digitar",
+      "texto": "RITMO",
+      "apoio": "Escreva",
+      "entrada": "corte"
+    },
+    {
+      "t": 16,
+      "tipo": "celular",
+      "texto": "Veja",
+      "apoio": "o resultado",
+      "imagem": "onda.jpg",
+      "entrada": "encaixe"
+    }
+  ]
+}

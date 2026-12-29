@@ -1,0 +1,1 @@
+voz.py e sfx.py gravam aqui. Música própria: musica.wav, e aponte em plano.json.

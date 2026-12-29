@@ -1,6 +1,6 @@
 ---
 name: editar-video
-description: Edita um vídeo falado do aluno (Reels, Shorts, TikTok, aula, anúncio) do bruto ao MP4 final — transcreve, escolhe as melhores tomadas, corta pela energia da voz, monta no HyperFrames num estilo da pasta estilos/ (com o template do estilo, quando existe), insere B-roll da get-brolls como cutaways sincronizados com a fala, mostra a prancha das cenas para aprovação, legenda, masteriza, entrega em saida/ e guarda na biblioteca. Use quando o aluno pedir "edita", "corta", "legenda", "deixa bonito", mandar um vídeo (em entrada/ ou o caminho de qualquer pasta) ou colar um pedido da biblioteca ("edita no estilo…", "com o template…", "usa o meu projeto … como base").
+description: Edita um vídeo falado do aluno (Reels, Shorts, TikTok, aula, anúncio) do bruto ao MP4 final — transcreve, escolhe as melhores tomadas, corta pela energia da voz, monta no HyperFrames num estilo da pasta estilos/ (com o template do estilo, quando existe), sincroniza imagens de apoio aprovadas com a fala, mostra a prancha das cenas para aprovação, legenda, masteriza, entrega em saida/ e guarda na biblioteca. Use quando o aluno pedir "edita", "corta", "legenda", "deixa bonito", mandar um vídeo (em entrada/ ou o caminho de qualquer pasta) ou colar um pedido da biblioteca ("edita no estilo…", "com o template…", "usa o meu projeto … como base").
 ---
 
 # Editar vídeo (bruto → MP4 pronto)

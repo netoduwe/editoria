@@ -1,6 +1,6 @@
 ---
 name: editar-video
-description: Edita um vídeo falado do aluno (Reels, Shorts, TikTok, aula, anúncio) do bruto ao MP4 final — transcreve, escolhe as melhores tomadas, corta pela energia da voz, monta no HyperFrames num estilo da pasta estilos/ (com o template do estilo, quando existe), insere B-roll da get-brolls como cutaways sincronizados com a fala, mostra a prancha das cenas para aprovação, legenda, masteriza, entrega em saida/ e guarda na biblioteca. Use quando o aluno pedir "edita", "corta", "legenda", "deixa bonito", mandar um vídeo (em entrada/ ou o caminho de qualquer pasta) ou colar um pedido da biblioteca ("edita no estilo…", "com o template…", "usa o meu projeto … como base").
+description: Edita um vídeo falado do aluno (Reels, Shorts, TikTok, aula, anúncio) do bruto ao MP4 final — transcreve, escolhe as melhores tomadas, corta pela energia da voz, monta no HyperFrames num estilo da pasta estilos/ (com o template do estilo, quando existe), sincroniza imagens de apoio aprovadas com a fala, mostra a prancha das cenas para aprovação, legenda, masteriza, entrega em saida/ e guarda na biblioteca. Use quando o aluno pedir "edita", "corta", "legenda", "deixa bonito", mandar um vídeo (em entrada/ ou o caminho de qualquer pasta) ou colar um pedido da biblioteca ("edita no estilo…", "com o template…", "usa o meu projeto … como base").
 ---
 
 # Editar vídeo (bruto → MP4 pronto)
@@ -70,15 +70,10 @@ O template aplica a marca, legendas sincronizadas, efeitos sonoros próprios (se
 - Áudio: a voz vem do corte; SFX só onde o estilo pede, cada um preso a um evento da tela com o pico no quadro do evento. A skill `media-use` só busca SFX com login no HeyGen; sem ele, gere efeitos curtos e graves com o FFmpeg (veja como em `templates/editorial-tech/montar.mjs`). Sem música, a menos que o aluno peça ou a marca defina.
 - Legendas: fragmentos de 1–4 palavras, quebrando em pontuação/pausa; artigo e preposição grudam na palavra seguinte; nunca um fragmento só com "a", "de", "que".
 
-### B-roll como inserts (get-brolls)
-Quando o pedido ou o roteiro pede imagem de apoio (fato, notícia, marca, pessoa, produto, dado literal; veja `AGENTS.md`), colete com a skill get-brolls **depois do passo 4**, porque os tempos vêm da transcrição do corte.
-1. **Coleta** em `projetos/<nome>/broll/`, separada da composição (a get-brolls grava `BRIEF.md` e `RULES.md` na raiz do projeto dela, e eles não podem misturar com os da composição). Use caminhos absolutos e formato vertical:
-   ```bash
-   python "<kit>/.agents/skills/get-brolls/scripts/gb.py" init-brief --project "<kit>/projetos/<nome>/broll"
-   python "<kit>/.agents/skills/get-brolls/scripts/gb.py" init-rules --format reels --force --project "<kit>/projetos/<nome>/broll"
-   ```
-   Um beat por trecho de fala que precisa de apoio, com o `id` curto do assunto (ex.: `lancamento-iphone`) e a frase exata. Anote no seu plano o tempo de **timeline** de cada beat (início da palavra que cita o fato, em `corte-transcricao/transcript.json`). Siga a `SKILL.md` da get-brolls até o fim: prévias, **aprovação do aluno no Storyboard ou no chat** (nunca se autoaprove), `permit`, `fetch`, `verify` e `deliver`.
-2. **O que chega:** `projetos/<nome>/broll/entrega/NN-<beat>-<assunto>/` com o `.mp4` já cortado no trecho aprovado, a folha de quadros e o `ORIGEM.md` (fonte, autor, trecho, direitos). A mídia entregue é um hardlink **somente leitura** de `broll/brolls/clips/`: não edite nem mova; **copie**.
+### B-roll como inserts
+Depois do passo 4, use os tempos da transcrição do corte.
+1. Priorize as imagens do aluno. Para material externo, confira a fonte e as condições de uso e de crédito antes de baixar. Registre fonte, autoria, link, trecho e condições em `projetos/<nome>/broll/ORIGEM.md`. Se houver dúvida, proponha um gráfico original ou deixe a fala em tela.
+2. Relacione cada trecho à frase e ao momento da fala. Mostre a prévia ao aluno e aguarde a aprovação. Preserve os originais.
 3. **Para a composição:** copie cada corte para `composicao/assets/broll/<beat>.mp4` (o HyperFrames só enxerga o que está dentro da pasta da composição). Com template: o `editorial-tech` ainda não tem cena de B-roll, e o `index.html` que o `montar.mjs` gera não se edita à mão. Num vídeo que precisa de B-roll, monte sem template ou avise o aluno que o template ainda não aceita inserts.
 4. **Insert sincronizado com a fala:** um `<video>` por beat, numa trilha acima do vídeo do aluno e abaixo da legenda:
    ```html

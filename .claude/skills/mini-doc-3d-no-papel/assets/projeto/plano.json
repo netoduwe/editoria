@@ -1,0 +1,5 @@
+{"dur": 12.5333, "voz": "som/voz.wav", "musica": "", "entrada": 0, "fundo": -13, "sobe": 3.5, "alvo": -14.1, "sfx": [
+[0.05, "tick", -23, "ini"], [1.65, "pop", -23, "pico"], [2.4, "whoosh", -13, "pico"], [2.5, "boom", -14, "pico"], [2.5, "fogo", -22, "ini", 2.6],
+[3.65, "tictac", -22, "ini", 1.0], [4.0, "boom", -19, "pico"], [4.98, "whip", -14, "pico"], [5.1, "graos", -22, "ini"], [6.9, "sobe", -20, "pico"], [7.3, "boom", -15, "pico"],
+[7.85, "whoosh", -17, "pico"], [7.9, "gaveta", -17, "ini"], [8.55, "papel", -17, "pico"], [9.0, "carimbo", -14, "pico"], [9.15, "fogo", -19, "ini", 1.3],
+[10.4, "luz", -13, "pico"], [10.4, "whoosh", -16, "pico"], [11.2, "pop", -23, "pico"], [12.4, "tick", -23, "ini"]]}

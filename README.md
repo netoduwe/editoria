@@ -1,5 +1,11 @@
 # Editor IA — seu editor de vídeo com Claude/Codex
 
+**Editor IA é um projeto de @duweneto.** Uso exclusivo de assinantes ativos com acesso ao Editor IA. Revenda e redistribuição proibidas. [Leia a licença e as exceções](LICENSE.md).
+
+[Ver as 38 skills](SKILLS.md) · [Instalar o kit](SETUP-PROMPT.md) · [Novidades](CHANGELOG.md)
+
+Para começar, peça “faça um mini-doc 3D no papel sobre a minha marca” ou “edite esta entrevista em Lutz C e ajuste a trilha sob a voz”. Consulte o catálogo para ver quais formatos usam um motor próprio e quais orientam a edição.
+
 Você joga um vídeo, escolhe um estilo e recebe o vídeo editado: cortado, legendado, com animações e áudio nivelado. E ainda copia o estilo de edição de qualquer criador que você admira.
 
 ## Começar (uma vez)

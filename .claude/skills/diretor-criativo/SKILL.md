@@ -1,6 +1,6 @@
 ---
 name: diretor-criativo
-description: Diretor criativo de vídeos curtos (reels, anúncios, motion, vídeo editado com cenas gráficas). Antes de qualquer animação final, constrói o vídeo inteiro no papel e em prévia: roteiro com retenção, storyboard plano a plano, direção de câmera, texto e transições, e uma prévia quadro a quadro renderizada no próprio motor para o aluno aprovar. Use quando o aluno pedir para dirigir, roteirizar, fazer storyboard, "deixar o vídeo bem elaborado/premium", ou antes de um motion ou edição com cenas gráficas.
+description: "Diretor criativo de vídeos curtos (reels, anúncios, motion, vídeo editado com cenas gráficas). Antes de qualquer animação final, constrói o vídeo inteiro no papel e em prévia: roteiro com retenção, storyboard plano a plano, direção de câmera, texto e transições, e uma prévia quadro a quadro renderizada no próprio motor para o aluno aprovar. Use quando o aluno pedir para dirigir, roteirizar, fazer storyboard, \"deixar o vídeo bem elaborado/premium\", ou antes de um motion ou edição com cenas gráficas."
 ---
 
 # Diretor Criativo

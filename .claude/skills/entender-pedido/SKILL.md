@@ -15,6 +15,9 @@ O aluno não é técnico. Ele diz o resultado que quer; você traduz em briefing
 4. Se ele citou referência (link, ID da biblioteca, projeto antigo), abra.
 
 ## 2. Classificar o pedido
+
+Para um formato específico, consulte o [catálogo do kit](../../../SKILLS.md) e leia o SKILL.md da pasta indicada. Dê prioridade ao formato pedido. Combine-o com o fluxo de edição, direção ou revisão abaixo. Use só uma das duas cópias da skill.
+
 | O aluno diz | Caminho |
 |---|---|
 | "edita", "corta", "legenda", "tira as pausas", manda um vídeo falado | `editar-video` |
@@ -24,7 +27,7 @@ O aluno não é técnico. Ele diz o resultado que quer; você traduz em briefing
 | "quero que fique premium / bem elaborado", vídeo com muitas cenas gráficas | `diretor-criativo` antes do executor |
 | "copia o estilo deste vídeo" (para usar nos vídeos dele) | `copiar-estilo` |
 | "faz igual a esse vídeo, com os mesmos efeitos", "reconstrói" | `reconstruir-video` |
-| "põe b-roll", roteiro cita notícia, marca, pessoa ou dado | `get-brolls` + `editar-video` |
+| "põe b-roll", roteiro cita notícia, marca, pessoa ou dado | `editar-video`; use arquivos fornecidos ou material externo com direitos confirmados e origem registrada |
 | "muda tal coisa" num vídeo já feito | edite o projeto existente |
 | "me ajuda a gravar", "faz o roteiro" | escreva o roteiro (gancho, passos, CTA), sem editar nada |
 

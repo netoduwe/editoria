@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "status": "draft",
+  "timebase": "timeline",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "duration_frames": 240,
+  "assumptions": [
+    "Exemplo sintético de 8 s; arquivos abaixo são placeholders e não podem ser renderizados.",
+    "Bruto hipotético conformado a 30 fps; omissão dos frames source 150–180 após revisão da fala.",
+    "Preset split adaptado sem matte; motor monta câmera por source_segments.",
+    "Motion, fontes, ganhos e tempos são propostos; não extraídos da referência."
+  ],
+  "assets": [
+    {"id": "presenter", "kind": "video", "path": "assets/REPLACE-presenter.mp4", "origin": "Bruto hipotético do usuário", "duration_frames": 300, "prepared_fps": 30},
+    {"id": "interface", "kind": "image", "path": "assets/REPLACE-interface.png", "origin": "Screenshot real a fornecer"}
+  ],
+  "source_segments": [
+    {"asset_id": "presenter", "source_start_frame": 0, "source_end_frame": 150, "timeline_start_frame": 0},
+    {"asset_id": "presenter", "source_start_frame": 180, "source_end_frame": 270, "timeline_start_frame": 150}
+  ],
+  "scenes": [
+    {
+      "id": "hook", "start_frame": 0, "end_frame": 33, "layout_type": "split",
+      "purpose": "Dar contexto e curiosidade", "background": "#252832",
+      "elements": [
+        {"id": "hook_label", "kind": "text", "text": "CHECK", "spec": "Título serifado; tema substituível", "start_frame": 0, "end_frame": 33, "rect": [240, 300, 600, 160], "z": 1, "provenance": "proposed", "motion": [{"frame": 0, "opacity": 0, "y": 24}, {"frame": 6, "opacity": 1, "y": 0, "ease": "power3.out"}]}
+      ]
+    },
+    {
+      "id": "identify", "start_frame": 33, "end_frame": 81, "layout_type": "product_card",
+      "purpose": "Identificar um checklist", "background": "#FFFFFF",
+      "elements": [
+        {"id": "item_name", "kind": "text", "text": "CHECKLIST", "spec": "Serifa itálica; ícone pode ser acrescentado após escolha da marca", "start_frame": 33, "end_frame": 81, "rect": [180, 880, 720, 200], "z": 2, "provenance": "proposed", "motion": [{"frame": 33, "opacity": 0, "scale": 0.94}, {"frame": 42, "opacity": 1, "scale": 1, "ease": "power3.out"}]}
+      ]
+    },
+    {
+      "id": "proof", "start_frame": 81, "end_frame": 180, "layout_type": "evidence_full",
+      "purpose": "Mostrar os erros reais apontados no roteiro", "background": "Cópia ampliada e desfocada de interface",
+      "elements": [
+        {"id": "proof_ui", "kind": "image", "asset_id": "interface", "spec": "Crop do controle/resultado citado; sem inventar alertas", "start_frame": 81, "end_frame": 180, "rect": [140, 220, 800, 1120], "z": 1, "provenance": "proposed", "motion": [{"frame": 81, "scale": 1}, {"frame": 179, "scale": 1.03, "ease": "none"}]}
+      ]
+    },
+    {
+      "id": "closing", "start_frame": 180, "end_frame": 240, "layout_type": "face_full",
+      "purpose": "Concluir e pedir uma ação", "background": "Bruto do apresentador", "elements": []
+    }
+  ],
+  "captions": [
+    {"id": "c1", "start_frame": 0, "end_frame": 12, "text": "Não publique", "role": "speech", "center": [540, 915], "style": "Sans extra bold 84 px, branco"},
+    {"id": "c2", "start_frame": 12, "end_frame": 33, "text": "no escuro", "role": "speech", "center": [540, 915], "style": "Sans extra bold 84 px, branco"},
+    {"id": "c3", "start_frame": 90, "end_frame": 120, "text": "erros", "role": "emphasis", "center": [540, 1460], "style": "Serifa itálica 112 px, branco"},
+    {"id": "c4", "start_frame": 120, "end_frame": 150, "text": "visíveis", "role": "emphasis", "center": [540, 1460], "style": "Serifa itálica 112 px, branco"},
+    {"id": "c5", "start_frame": 210, "end_frame": 240, "text": "comente CHECK", "role": "cta", "center": [540, 1440], "style": "Verbo serifado branco; CHECK sans coral; duas linhas"}
+  ],
+  "audio_cues": [
+    {"id": "voice1", "kind": "voice", "asset_id": "presenter", "start_frame": 0, "end_frame": 150, "media_start_frame": 0, "gain_db": 0, "sync_event": "source segment 0", "offset_frames": 0, "provenance": "proposed"},
+    {"id": "voice2", "kind": "voice", "asset_id": "presenter", "start_frame": 150, "end_frame": 240, "media_start_frame": 180, "gain_db": 0, "sync_event": "source segment 1", "offset_frames": 0, "provenance": "proposed"}
+  ]
+}

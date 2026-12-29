@@ -1,0 +1,66 @@
+{
+  "titulo": "Quando cortar?",
+  "marca": "exemplo",
+  "duracao": 12,
+  "loop": true,
+  "cenas": [
+    {
+      "t": 0,
+      "tipo": "lente",
+      "apoio": "Quando",
+      "texto": "cortar?",
+      "visual": "Objetiva desmontada e pergunta",
+      "motion": "As peças giram e a íris se fecha."
+    },
+    {
+      "t": 1.8,
+      "tipo": "celular",
+      "texto": "Na imagem?",
+      "entrada": "mergulho",
+      "visual": "A lente revela a câmera de um celular.",
+      "motion": "O aparelho gira e a pergunta aparece na tela."
+    },
+    {
+      "t": 4,
+      "tipo": "falante",
+      "texto": "Ou no som?",
+      "entrada": "iris",
+      "visual": "O círculo do alto-falante ocupa o centro.",
+      "motion": "O cone reage à intensidade da faixa."
+    },
+    {
+      "t": 5.64,
+      "tipo": "onda",
+      "apoio": "Encontre",
+      "texto": "o pico.",
+      "entrada": "encaixe",
+      "visual": "O espectro circular abre uma linha.",
+      "motion": "O cursor se aproxima do ponto de corte."
+    },
+    {
+      "t": 7.28,
+      "tipo": "pausa",
+      "texto": "Espere.",
+      "entrada": "iris",
+      "visual": "A linha dá lugar às duas barras da pausa.",
+      "motion": "As barras se afastam."
+    },
+    {
+      "t": 8.65,
+      "tipo": "tecla",
+      "texto": "Corte.",
+      "entrada": "corte",
+      "pico": 9.5,
+      "visual": "Tecla escura sobre papel.",
+      "motion": "A tecla cede no momento do corte e volta."
+    },
+    {
+      "t": 10.12,
+      "tipo": "escrita",
+      "texto": "Reveja.",
+      "entrada": "subida",
+      "visual": "Caligrafia sobre grafite.",
+      "motion": "Um traço conduz o olhar de volta à lente."
+    }
+  ]
+}

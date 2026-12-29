@@ -1,0 +1,101 @@
+{
+ "fps": 30,
+ "idioma": "pt",
+ "narracao": "narracao.ogg",
+ "cauda": 1.2,
+ "marca": {
+  "nome": "Sua Marca Aqui",
+  "logo": null,
+  "garantia": "7 dias"
+ },
+ "cores": {
+  "parede": "#FBD3A4",
+  "cor1": "#D4572E",
+  "cor2": "#EBA83A",
+  "cor3": "#23666B"
+ },
+ "personagem": {
+  "pele": "#F8C8A0",
+  "cabelo": "chanel",
+  "corCabelo": "#3A2430",
+  "blusa": "#EDA52B",
+  "listra": "#FFF3DC",
+  "calca": "#24505A",
+  "tenis": "#FFF6E8",
+  "oculos": false,
+  "tamanho": 1
+ },
+ "legenda": {
+  "y": 1450,
+  "destaque": "#FFFFFF"
+ },
+ "trilha": {
+  "virada": "sequencia",
+  "bpm": 104,
+  "volume": 1,
+  "efeitos": 1
+ },
+ "roteiro": [
+  {
+   "id": "meia",
+   "texto": "Foi só abaixar pra pegar a meia... e a lombar travou!"
+  },
+  {
+   "id": "pergunta",
+   "texto": "Já aconteceu com você?"
+  },
+  {
+   "id": "medo",
+   "texto": "A crise até passa. Mas o medo fica."
+  },
+  {
+   "id": "levanta",
+   "texto": "Você levanta da cama devagar,"
+  },
+  {
+   "id": "peso",
+   "texto": "evita pegar peso, e pensa duas vezes antes de abaixar.",
+   "passagem": true
+  },
+  {
+   "id": "recaida",
+   "texto": "Aí dói de novo... e você tenta mais um exercício solto da internet."
+  },
+  {
+   "id": "sequencia",
+   "texto": "E se você tivesse uma sequência simples, só dar o play e acompanhar?"
+  },
+  {
+   "id": "rotina",
+   "texto": "De cinco a sete movimentos leves, três vezes por semana,",
+   "passagem": true
+  },
+  {
+   "id": "cama",
+   "texto": "na cama,"
+  },
+  {
+   "id": "cadeira",
+   "texto": "na cadeira,"
+  },
+  {
+   "id": "tapete",
+   "texto": "ou no tapetinho da sua casa. Sem aparelho."
+  },
+  {
+   "id": "volta",
+   "texto": "Pra você voltar a se mexer com mais confiança.",
+   "passagem": true
+  },
+  {
+   "id": "convite",
+   "texto": "Olha o que conta quem já fez!",
+   "so_com_depoimentos": true
+  },
+  {
+   "id": "acao",
+   "texto": "E você tem sete dias pra testar. Não gostou? Pede o dinheiro de volta. Toque no botão, e comece hoje.",
+   "passagem": true
+  }
+ ]
+}

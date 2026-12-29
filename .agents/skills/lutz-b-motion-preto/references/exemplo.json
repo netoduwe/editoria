@@ -1,0 +1,265 @@
+{
+  "end": 12.03,
+  "intro": {
+    "lead": "QUAIS SÃO AS",
+    "pivot": "3",
+    "main": "VARIÁVEIS?",
+    "end": 1.43333
+  },
+  "keys": [
+    "NUTRICIONISTA",
+    "DIETA",
+    "COMER",
+    "MEDITERRÂNEA"
+  ],
+  "items": [
+    {
+      "t": 4.06,
+      "lead": "O QUE",
+      "tail": "ELE COME,"
+    },
+    {
+      "t": 4.73,
+      "lead": "QUANTO",
+      "tail": "ELE COME,"
+    },
+    {
+      "t": 5.43,
+      "lead": "QUANDO",
+      "tail": "ELE COME."
+    }
+  ],
+  "symbols": [
+    "cenoura",
+    "porcao",
+    "relogio"
+  ],
+  "vis": [
+    {
+      "t": 0,
+      "what": "talk"
+    },
+    {
+      "t": 6.53333,
+      "what": "prato"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0.0,
+      "x": 0.56625,
+      "y": 0,
+      "zoom": 1,
+      "cut": true
+    },
+    {
+      "t": 0.66667,
+      "x": 0.55343,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 1.4,
+      "x": 0.58255,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 1.43333,
+      "x": 0.55469,
+      "y": 0,
+      "zoom": 1,
+      "cut": true
+    },
+    {
+      "t": 2.5,
+      "x": 0.59516,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 3.33333,
+      "x": 0.57043,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 4.46667,
+      "x": 0.52164,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 5.66667,
+      "x": 0.55859,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 6.5,
+      "x": 0.5513,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 6.53333,
+      "x": 0.53762,
+      "y": 0,
+      "zoom": 1,
+      "cut": true
+    },
+    {
+      "t": 8.16667,
+      "x": 0.55933,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 9.43333,
+      "x": 0.5436,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 10.36667,
+      "x": 0.52848,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    },
+    {
+      "t": 11.9,
+      "x": 0.6123,
+      "y": 0,
+      "zoom": 1,
+      "cut": false
+    }
+  ],
+  "caps": [
+    {
+      "t": 0.0,
+      "s": "Quais são as 3 variáveis?",
+      "wt": [
+        0.0,
+        0.4,
+        0.52,
+        0.593,
+        0.96
+      ]
+    },
+    {
+      "t": 1.43333,
+      "s": "que um nutricionista",
+      "wt": [
+        0.0,
+        0.087,
+        0.227
+      ]
+    },
+    {
+      "t": 2.12,
+      "s": "pode mexer na dieta",
+      "wt": [
+        0.0,
+        0.26,
+        0.56,
+        0.68
+      ]
+    },
+    {
+      "t": 2.94,
+      "s": "de qualquer pessoa do mundo?",
+      "wt": [
+        0.0,
+        0.28,
+        0.44,
+        0.68,
+        0.84
+      ]
+    },
+    {
+      "t": 4.06,
+      "s": "O que ele come,",
+      "wt": [
+        0.0,
+        0.2,
+        0.273,
+        0.46
+      ]
+    },
+    {
+      "t": 4.73,
+      "s": "quanto ele come,",
+      "wt": [
+        0.0,
+        0.27,
+        0.51
+      ]
+    },
+    {
+      "t": 5.43,
+      "s": "quando ele come.",
+      "wt": [
+        0.0,
+        0.21,
+        0.45
+      ]
+    },
+    {
+      "t": 6.53333,
+      "s": "Então, por exemplo,",
+      "wt": [
+        0.0,
+        0.167,
+        0.367
+      ]
+    },
+    {
+      "t": 7.12,
+      "s": "o que você come?",
+      "wt": [
+        0.0,
+        0.1,
+        0.18,
+        0.52
+      ]
+    },
+    {
+      "t": 7.9,
+      "s": "Vai entrar a paleo diet,",
+      "wt": [
+        0.0,
+        0.1,
+        0.699,
+        0.872,
+        1.246
+      ]
+    },
+    {
+      "t": 9.52,
+      "s": "a dieta carnívora,",
+      "wt": [
+        0.0,
+        0.22,
+        0.38
+      ]
+    },
+    {
+      "t": 10.68,
+      "s": "a mediterrânea.",
+      "wt": [
+        0.0,
+        0.28
+      ]
+    }
+  ]
+}
